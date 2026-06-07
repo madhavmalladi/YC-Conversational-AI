@@ -1,0 +1,20 @@
+{
+  "name": "Data Processing Agreement v3.pdf",
+  "chunks": [
+    {
+      "text": "Clause 2.1 — Aggregate claims data, including age_band and region attributes, may be licensed to qualified research counterparties for cohort study purposes.",
+      "page": 1,
+      "section": "2.1 Permitted Data"
+    },
+    {
+      "text": "Clause 4.2 — Raw ICD-10 diagnosis_code values are classified as restricted personal health information (PHI). Row-level disclosure is prohibited. Category-level (diagnosis_category) aggregation is the permitted compliant alternative.",
+      "page": 2,
+      "section": "4.2 Restricted Fields"
+    },
+    {
+      "text": "Clause 5.4 — All disclosures must be logged in a tamper-evident audit record retained for seven years.",
+      "page": 3,
+      "section": "5.4 Audit Obligations"
+    }
+  ]
+}

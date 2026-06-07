@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+mesa.db
+mesa.db-journal
+audit_store/
+media/*.mp3
+.DS_Store

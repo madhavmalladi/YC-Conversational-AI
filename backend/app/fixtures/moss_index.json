@@ -1,0 +1,52 @@
+{
+  "policies": [
+    {
+      "id": "doc_dpa_v3#clause_4.2",
+      "code": "RESTRICTED_DIAGNOSIS_CODES",
+      "title": "ICD diagnosis codes are restricted PII",
+      "text": "Raw ICD-10 diagnosis_code fields constitute restricted personal health information and may not be shared at row level. Category-level aggregation is permitted.",
+      "tags": ["diagnosis_code", "icd", "phi", "restricted", "diagnosis"],
+      "source_doc_id": "doc_dpa_v3"
+    },
+    {
+      "id": "doc_dpa_v3#clause_2.1",
+      "code": "AGGREGATE_OK",
+      "title": "Aggregate claims data is shareable",
+      "text": "Aggregate claims data including age_band and region may be licensed for cohort research.",
+      "tags": ["aggregate", "claims", "age_band", "region", "cohort"],
+      "source_doc_id": "doc_dpa_v3"
+    },
+    {
+      "id": "doc_license_v2#clause_7.3",
+      "code": "MAX_DURATION",
+      "title": "License term ceiling",
+      "text": "Data licenses may not exceed 12 months without executive sign-off.",
+      "tags": ["duration", "term", "months", "license"],
+      "source_doc_id": "doc_license_v2"
+    }
+  ],
+  "terms": [
+    {
+      "id": "term_pricing_band",
+      "text": "Standard aggregate claims access is priced $40k-$70k for 6-12 month terms.",
+      "tags": ["price", "pricing", "usd", "cost"]
+    },
+    {
+      "id": "term_data_scope",
+      "text": "Permitted data scopes: aggregate_claims, aggregate_diagnosis_category. Forbidden: raw_diagnosis_code.",
+      "tags": ["data_scope", "scope", "fields"]
+    }
+  ],
+  "precedents": [
+    {
+      "id": "precedent_2025_cohort",
+      "text": "In a prior cohort study, raw diagnosis codes were down-scoped to diagnosis_category buckets and approved by compliance.",
+      "tags": ["diagnosis", "diagnosis_category", "precedent", "cohort", "aggregate"]
+    },
+    {
+      "id": "precedent_pricing_deal",
+      "text": "Comparable 6-month aggregate license closed at $60,000.",
+      "tags": ["price", "pricing", "deal", "6"]
+    }
+  ]
+}
